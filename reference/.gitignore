@@ -1,7 +1,0 @@
-__pycache__/
-*.py[cod]
-*.pem
-*.db
-*.db-*
-owner-state/
-state/
