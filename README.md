@@ -1,5 +1,7 @@
 # דף העברות משותף לשני עוזרים
 
+> **Beta.** This repository documents a handoff workflow, not a ready-to-install integration. Independent setup and end-to-end reproduction with both Instinct and Muse have not been verified. Local simulations can test the workflow rules, not real product access, identity, or delivery. See the [setup notes](SETUP.md).
+
 כששני עוזרים יכולים לטפל באותה משימה, קל להפעיל את אותה פעולה פעמיים. הדוגמה הזו מציעה דרך פשוטה למנוע זאת: רושמים את המשימה במקום משותף, בוחרים מבצע אחד ומפרידים בין קבלת עדכון לבין רשות לפעול.
 
 זהו מדריך לתרגול, לא חיבור מוכן בין מוצרים. כל הדוגמאות בדיוניות. אפשר להריץ את התרגיל על לוח פרטי, מסד נתונים פשוט או גיליון משותף. לא צריך חשבונות אמיתיים, חיבור למייל או גישה למערכת ייצור.
