@@ -51,3 +51,13 @@ You can start without automation. If you add notifications, send only a cue that
 - [Publication check](checks/publication.md) to keep real data out of a public example.
 
 This process does not guarantee instant delivery or exactly-once execution. In the manual exercise, one executor, a fresh read and recorded evidence help prevent duplicate work. Before applying the same method to an irreversible action, work out how to verify whether it already happened and what to do when the answer is unclear.
+
+## Roadmap and known limits
+
+- **Next:** Have an independent tester set up both products and run the two-way handoff on a new private board. Use the [fresh setup checklist](checks/fresh-setup.md) and report a sanitized result in a GitHub issue.
+- **After that:** Use reported setup failures and gaps to improve the guide, examples, and checks. See [how to contribute](CONTRIBUTING.md).
+- **Limits today:** The guide does not establish signed assistant identity, instant delivery, or exactly-once execution. An optional notification only signals a change. The current board state, one executor, and verifiable evidence remain the basis for acting.
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE).
