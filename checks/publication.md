@@ -1,7 +1,7 @@
-# בדיקה לפני שמפרסמים דוגמה
+# Check before publishing an example
 
-1. פותחים את הקבצים שיועלו, כולל תיקיות משנה. לא מסתפקים בשם הקובץ או בהבטחה שהמידע בדיוני.
-2. מוודאים שאין יומן עבודה, יצוא מלוח אמיתי, צילומי מסך, מזהים אמיתיים, כתובות פרטיות, סודות או חומר שהתקבל בשיחה. מסירים גם קבצי הגדרות והיסטוריית גרסאות שאינם חלק מן הדוגמה. עוברים ידנית על התוכן ומחפשים דפוסים של סודות ופרטי קשר. אם צריך מזהה או שם כדי שהדוגמה תהיה ברורה, ממציאים אותו ובודקים שאינו מפנה לדבר אמיתי.
-3. מריצים את [בדיקות הקבלה](acceptance.md) על נתוני ניסוי בלבד. מסבירים מה נבדק ומה לא, ולא מכנים בדיקה ידנית ״אימות מערכת חיה״.
-4. בודקים שכל הפניה בתוך הקבצים מגיעה לקובץ המתוכנן. דוגמה שאמורה להיות עצמאית לא מפנה ללוח העבודה או לחשבון אמיתי.
-5. מקבלים אישור לגרסה הסופית ולקהל לפני שיוצרים מאגר ציבורי או מעלים אליו חומר. שינוי בקהל, בתוכן או ביעד מחייב בדיקה מחודשת לפני פרסום.
+1. Open the files that will be uploaded, including subfolders. Do not rely on a filename or an assurance that its contents are fictional.
+2. Check for work logs, exports from real boards, screenshots, real identifiers, private addresses, secrets and material from private conversations. Exclude configuration and revision history that are not part of the example. Inspect the contents manually and scan for secret and contact patterns. If the example needs a name or ID, invent one and confirm that it does not point to anything real.
+3. Run the [acceptance checks](acceptance.md) on test data only. Explain what was tested and what was not. Do not call a manual exercise live-system verification.
+4. Check that each reference points to the intended file. A self-contained example must not refer to a real board or account.
+5. Get approval for the exact final version and audience before creating a public repository or uploading anything to one. If the audience, contents or destination changes, review the new release before publishing.

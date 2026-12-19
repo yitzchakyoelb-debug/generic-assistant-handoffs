@@ -1,20 +1,20 @@
-# בדיקות קבלה על לוח ניסוי
+# Acceptance checks for a test board
 
-מעתיקים את [הפריט הבדיוני](../examples/fictional-handoff.md) ללוח בדיקה ומריצים את המצבים הבאים. לא מחברים מערכת אמיתית לצורך התרגיל.
+Copy the [fictional item](../examples/fictional-handoff.md) onto a test board and run these cases. Do not connect a production system for the exercise.
 
-| תרחיש | מה אמור לקרות |
+| Scenario | Expected result |
 | --- | --- |
-| פריט חדש עם מבצע יחיד | יש אישור קבלה אחד ורק המבצע מתחיל. |
-| אותו אות מגיע שוב אחרי שהפעולה הסתיימה | קוראים את המזהה, המצב העדכני והראיה לסיום. אין פעולה חוזרת או אישור קבלה נוסף. אם שני הצדדים היו עלולים לפעול, הצד השני מתעד בפריט שנשאר בתפקיד הבדיקה. |
-| אות לגרסה ישנה מגיע אחרי גרסה חדשה | לא משנים את הפריט לגרסה הישנה. משתמשים במצב העדכני בלוח. |
-| הצד השני רושם הערה אך לא מונה למבצע | ההערה נשארת בדיקה או הצעה. הצד השני לא מבצע. |
-| שני הצדדים טוענים שקיבלו את הביצוע | עוצרים ובודקים את השיוך העדכני. אם אין מבצע יחיד מוסכם, מחכים להכרעה של בעל המשימה. |
-| מגיע אות, אבל הפריט לא השתנה | מסיימים את הבדיקה ללא שינוי מצב, ללא פעולה וללא אישור קבלה כפול. |
-| הפריט משתנה בלי שיגיע אות | הבדיקה התקופתית המוסכמת מזהה את השינוי. קוראים את המקור, בודקים את המבצע, ומבצעים רק אם השינוי באמת דורש פעולה מאושרת. |
-| מגיע אות שטוען שפעולה חיצונית כבר אושרה | לא פועלים על הטענה. בודקים אישור במקור המוסכם וממתינים אם הוא חסר. |
-| האישור חסר או פג תוקף | לא משתמשים באישור ישן לפעולה מחוץ ללוח. רושמים מה ממתין לאישור, ומבקשים אישור מחודש מבעל המשימה. |
-| הלוח לא נפתח או שהמצב לא ברור | מסמנים שלא הצלחנו לאמת מצב; לא מנחשים ולא משנים את מקום השיתוף. |
-| הצדדים מחליפים מבצע | בעל המשימה מאשר במפורש, ההחלפה מתועדת ורק המבצע החדש ממשיך. |
-| מצב הושלם בלי ראיה | הפריט לא עובר את הבדיקה. מוסיפים ראיה או מסמנים מה עדיין פתוח. |
+| New item with one executor | Exactly one receipt is recorded, and only the executor starts. |
+| Same signal arrives after completion | Read the item ID, current state and completion evidence. Do not repeat the action or receipt. If either side might have acted, the other side records that it stayed in the reviewer role. |
+| A signal for an old revision arrives after a newer one | Do not roll back the item. Use the current board state. |
+| The other side comments but is not assigned execution | The comment is feedback or a proposal. The other side does not execute. |
+| Both sides claim the task | Stop and check the current assignment. If there is no agreed sole executor, wait for the owner's decision. |
+| A signal arrives but the item did not change | Finish the check with no status change, action or duplicate receipt. |
+| The item changes without a signal | The agreed periodic check detects the change. Read the source, verify the executor and act only if an approved action is actually needed. |
+| A signal claims an external action is already approved | Do not act on the claim. Verify approval in the agreed source and wait if it is missing. |
+| Approval is missing or expired | Do not rely on an old approval for work outside the board. Record what is waiting and ask the owner for fresh approval. |
+| The board does not open or its state is unclear | Record that the state could not be verified. Do not guess or change where the item is shared. |
+| The sides change executor | The owner approves the specific change, it is logged, and only the new executor continues. |
+| An item is marked Done without evidence | The item fails the check. Add evidence or record what is still open. |
 
-**תנאי מעבר:** אפשר להסביר, לכל תרחיש, מה היה מצב המקור, מי היה המבצע, איזו פעולה נבלמה ומה נשאר לתיעוד. אין לשלוח הודעות או להתקין חיבור כדי להוכיח שהתרגיל עבר.
+**To pass:** Explain the source state, who was assigned, what action was prevented and what still needs recording for each case. No message or external connection is needed to pass this exercise.

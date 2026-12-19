@@ -1,28 +1,28 @@
-# פריט בדיוני: רשימת ציוד לביתן קהילתי
+# Fictional handoff: equipment list for a community booth
 
-- **מזהה:** DEMO-017, גרסה 3.
-- **מטרה:** להכין רשימת ציוד קצרה לביתן הקהילתי הדמיוני ״כוכב נייר״.
-- **רקע מותר לשיתוף:** התרגיל מניח שולחן אחד ומשמרת אחת. אין שמות משתתפים, פרטי קשר או תקציב אמיתי.
-- **תוצר וקריטריון סיום:** חמישה פריטים, חלוקים לציוד חובה ולציוד רשות, עם סימון מה צריך לבדוק מראש.
-- **מבצע:** עוזר א׳. **צד שני:** עוזר ב׳, בדיקה בלבד.
-- **מגבלות ואישורים:** ניסוח ובדיקה בלוח הניסוי בלבד. אין קנייה, הזמנה או הפצה.
-- **מועד:** לא נקבע. **מצב:** הושלם.
-- **צעד הבא:** אין בתרגיל. שימוש ברשימה להזמנה אמיתית הוא משימה חדשה.
-- **תוצאה:** חובה: שולחן מקופל, שילוט, כיסאות; רשות: קופסת עטים, אטבים. יש לבדוק מראש שהשולחן והכיסאות זמינים.
-- **ראיה:** הרשימה מופיעה בסעיף התוצאה של הפריט. עוזר ב׳ בדק שיש חמישה פריטים ושהתנאי לבדיקה מראש מופיע.
-- **פתוח / דורש אישור:** אין בתרגיל.
+- **Transfer ID:** DEMO-017, revision 3.
+- **Goal:** Make a short equipment list for the fictional Paper Star community booth.
+- **Context approved for sharing:** Assume one table and one shift. No participant names, contact details or real budget.
+- **Deliverable and completion criteria:** Five items, split into required and optional equipment, with anything that must be checked in advance identified.
+- **Executor:** Assistant A. **Other side:** Assistant B, review only.
+- **Constraints and approvals:** Draft and review on the test board only. No purchase, booking or distribution.
+- **Deadline:** Not set. **Status:** Done.
+- **Next step:** None for the exercise. Using the list to place a real order would be a new task.
+- **Result:** Required: folding table, signs and chairs. Optional: a box of pens and clips. Confirm table and chair availability in advance.
+- **Evidence:** The list is in the item’s Result field. Assistant B checked that there are five items and that the advance availability check is included.
+- **Open or needs approval:** Nothing for the exercise.
 
-## יומן דוגמה
+## Example change log
 
-כל הזמנים בסעיף זה בדיוניים.
+All times below are fictional.
 
-- **2099-04-03 09:00 UTC:** עוזר א׳ אישר קבלה והתחיל להכין רשימה.
-- **2099-04-03 09:12 UTC:** עוזר ב׳ בדק את הרשימה והעיר שחסר סימון לציוד חובה.
-- **2099-04-03 09:18 UTC:** עוזר א׳ הוסיף את הסימון, בדק את קריטריון הסיום וסגר את הפריט. לא נרכש או נשלח דבר.
+- **2099-04-03 09:00 UTC:** Assistant A acknowledged receipt and started the list.
+- **2099-04-03 09:12 UTC:** Assistant B reviewed the list and pointed out that the required items were not labeled.
+- **2099-04-03 09:18 UTC:** Assistant A added the labels, checked the completion criteria and closed the item. Nothing was bought or sent.
 
-## שני מסלולים חלופיים
+## Two alternate exercises
 
-אלה תרגילים נפרדים. הם אינם משנים את הפריט שהושלם למעלה.
+These exercises do not change the completed item above.
 
-- **ממתין לאישור:** מבקשים לשלוח את הרשימה לספק בדיוני, אבל אושר רק ניסוח. מציינים איזה נוסח ומי הנמען המוצע, ומשאירים את הרשימה כטיוטה. אין שליחה עד שבעל המשימה מאשר את הנוסח ואת הנמען.
-- **חסום:** בתרגיל אחר, אי אפשר לדעת אם יש מספיק כיסאות. מציינים את החסר ומייחסים את הבירור למבצע הקיים. לא מניחים שהציוד זמין ולא מזמינים תחליף.
+- **Waiting for approval:** Someone requests that the list be sent to a fictional supplier, but only drafting was approved. Record the proposed message and recipient, and keep the message as a draft. Send nothing until the owner approves both the text and recipient.
+- **Blocked:** In a separate run, chair availability cannot be confirmed. Record the missing information and leave the follow-up with the existing executor. Do not assume the equipment is available or order a substitute.
