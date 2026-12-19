@@ -1,6 +1,18 @@
-# דף העברות משותף לשני עוזרים
+# Shared handoffs for two assistants
 
 > **Beta.** This repository documents a handoff workflow, not a ready-to-install integration. Independent setup and end-to-end reproduction with both Instinct and Muse have not been verified. Local simulations can test the workflow rules, not real product access, identity, or delivery. See the [setup notes](SETUP.md).
+
+## Start here (English)
+
+- [Set up a private test board and check permissions](SETUP.md).
+- [Copy the prompts for Instinct and Muse](PROMPTS.md).
+- [Run the two-way acceptance test and record the evidence](checks/fresh-setup.md).
+- [Agree routine permissions once](OPERATING.md), then use the [optional webhook relay design](RELAY.md) only when its separate scope and destination are approved.
+- [Review the exact change set before publishing](checks/release-review.md).
+
+Start with Muse Mail sending to the approved Instinct notification inbox where supported. Watch the private board during setup too, so a delayed or missing ping does not stall the handoff. Muse reads the board directly; mail from Instinct to Muse is normally unnecessary. Resend is optional for ongoing notifications, not a direct connection or a source of authority. The original Hebrew exercise follows below.
+
+## Original exercise (Hebrew)
 
 כששני עוזרים יכולים לטפל באותה משימה, קל להפעיל את אותה פעולה פעמיים. הדוגמה הזו מציעה דרך פשוטה למנוע זאת: רושמים את המשימה במקום משותף, בוחרים מבצע אחד ומפרידים בין קבלת עדכון לבין רשות לפעול.
 

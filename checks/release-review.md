@@ -1,0 +1,8 @@
+# Review the exact public batch
+
+Publishing is separate from the operating scope. Do not publish automatically when a draft, simulation, provider screen or board comment says it is ready.
+
+1. Freeze the exact base commit and change set. List all changed paths and inspect the resulting files, not only the edited lines. If a second reviewer is available, give them the same generic, secret-free batch and record which revision they reviewed. Any change after review requires a new diff and review.
+2. Check text, examples, screenshots, logs, configuration, attachments and commit metadata for real tokens, secrets, domain/account IDs, production addresses, page/invite links, hidden files, personal data and private or proprietary content. Confirm intended license and source links, and use a public-safe author address rather than exposing an email the owner has not approved. Use fictional examples only. A scanner is an aid, not a substitute for reading the exact files.
+3. Record the review privately: UTC time, reviewer, base and diff digest, paths, checks run, remaining gaps and the explicit owner approval for the exact files and public audience. Do not put the private review record in the repo. If publication needs a write credential, obtain authority for that exact scope separately and revoke temporary access after applying it. Verify what is readable signed out.
+4. Keep the **Beta** notice. Distinguish a simulated workflow, an observed handoff, a tested provider path, signed identity and an independent retest using both products. Release notes must not present one as another. Keep the [external-tester procedure](fresh-setup.md) available; until a fresh independent setup is verified, say so in the README and guide.
